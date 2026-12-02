@@ -52,10 +52,10 @@
         Alphabet {
             display-name = "S.D.Locke";
             bindings = <
-&kp TAB       &kp Q  &kp W  &kp E           &kp R           &kp T                                   &mmv MOVE_UP                     &kp Y            &kp U          &kp I      &kp O    &kp P     &kp NON_US_BACKSLASH
-&kp LEFT_ALT  &kp A  &kp S  &kp D           &kp F           &kp G                   &mmv MOVE_LEFT  &mkp LCLK       &mmv MOVE_RIGHT  &kp H            &kp J          &kp K      &kp L    &kp SEMI  &kp SQT
-&kp LCTRL     &kp Z  &kp X  &kp C           &kp V           &kp B      &mkp RCLK                    &mmv MOVE_DOWN                   &kp N            &kp M          &kp COMMA  &kp DOT  &kp FSLH  &kp ESC
-                            &lt 1 LEFT_WIN  &kp LEFT_SHIFT  &kp SPACE                                                                &lt 2 RIGHT_WIN  &kp BACKSPACE  &kp ENTER
+&kp TAB       &kp Q  &kp W  &kp E           &kp R           &kp T                                   &mmv MOVE_UP                     &kp Y        &kp U          &kp I      &kp O    &kp P     &kp NON_US_BACKSLASH
+&kp LEFT_ALT  &kp A  &kp S  &kp D           &kp F           &kp G                   &mmv MOVE_LEFT  &mkp LCLK       &mmv MOVE_RIGHT  &kp H        &kp J          &kp K      &kp L    &kp SEMI  &kp SQT
+&kp LCTRL     &kp Z  &kp X  &kp C           &kp V           &kp B      &mkp RCLK                    &mmv MOVE_DOWN                   &kp N        &kp M          &kp COMMA  &kp DOT  &kp FSLH  &kp ESC
+                            &lt 1 LEFT_WIN  &kp LEFT_SHIFT  &kp SPACE                                                                &lt 2 SPACE  &kp BACKSPACE  &kp ENTER
             >;
 
             sensor-bindings = <&inc_dec_kp RIGHT LEFT>, <&rsr_trans>;
