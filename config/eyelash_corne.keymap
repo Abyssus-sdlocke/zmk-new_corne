@@ -58,19 +58,19 @@
                             &lt 1 LEFT_WIN  &kp LEFT_SHIFT  &kp SPACE                                                                &lt 2 RIGHT_WIN  &kp BACKSPACE  &kp ENTER
             >;
 
-            sensor-bindings = <&inc_dec_kp LEFT RIGHT>, <&rsr_trans>;
+            sensor-bindings = <&inc_dec_kp RIGHT LEFT>, <&rsr_trans>;
         };
 
         Symbols {
             display-name = "Kernel";
             bindings = <
-&kp TAB           &kp N1        &kp N2        &kp N3        &kp N4          &kp N5                               &kp UP                &kp N6     &kp N7         &kp N8     &kp N9       &kp N0         &kp ESC
-&kp LEFT_ALT      &kp F1        &kp F2        &kp F3        &kp F4          &kp F5                     &kp LEFT  &mkp LCLK  &kp RIGHT  &kp F6     &kp F7         &kp F8     &kp F9       &kp F10        &trans
-&kp LEFT_CONTROL  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3    &bt BT_SEL 4  &mkp RCLK              &kp DOWN              &kp MINUS  &kp EQUAL      &kp HOME   &kp PAGE_UP  &kp PAGE_DOWN  &kp END
+&kp TAB           &kp N1        &kp N2        &kp N3        &kp N4          &kp N5                               &kp UP                &kp N6     &kp N7         &kp N8         &kp N9     &kp N0     &kp ESC
+&kp LEFT_ALT      &trans        &trans        &trans        &trans          &trans                     &kp LEFT  &mkp LCLK  &kp RIGHT  &kp LEFT   &kp UP         &kp DOWN       &kp RIGHT  &kp MINUS  &kp EQUAL
+&kp LEFT_CONTROL  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3    &bt BT_SEL 4  &mkp RCLK              &kp DOWN              &kp HOME   &kp PAGE_UP    &kp PAGE_DOWN  &kp END    &trans     &trans
                                               &trans        &kp LEFT_SHIFT  &kp SPACE                                                  &kp SPACE  &kp BACKSPACE  &kp ENTER
             >;
 
-            sensor-bindings = <&inc_dec_kp UP DOWN>, <&rsr_trans>;
+            sensor-bindings = <&inc_dec_kp DOWN UP>, <&rsr_trans>;
         };
 
         Control {
