@@ -46,7 +46,7 @@ layers:
   - {t: LEFT WIN, h: Kernel}
   - $$mdi:apple-keyboard-shift$$
   - $$mdi:keyboard-space$$
-  - {t: RIGHT WIN, h: Sudo}
+  - {t: '$$mdi:keyboard-space$$', h: Sudo}
   - {t: '$$mdi:backspace$$', type: backspace}
   - {t: '$$mdi:keyboard-return$$', type: enter}
   Kernel:
