@@ -70,7 +70,7 @@
                                               &trans        &kp LEFT_SHIFT  &kp SPACE                                                  &kp SPACE  &kp BACKSPACE  &kp ENTER
             >;
 
-            sensor-bindings = <&inc_dec_kp DOWN UP>, <&rsr_trans>;
+            sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP>, <&rsr_trans>;
         };
 
         Control {
@@ -82,7 +82,7 @@
             >;
 
             label = "Sudo";
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+            sensor-bindings = <&inc_dec_kp DOWN UP>;
         };
     };
 };
