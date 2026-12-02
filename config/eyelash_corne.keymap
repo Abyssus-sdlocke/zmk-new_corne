@@ -54,20 +54,20 @@
             bindings = <
 &kp TAB       &kp Q  &kp W  &kp E           &kp R           &kp T                                   &mmv MOVE_UP                     &kp Y        &kp U          &kp I      &kp O    &kp P     &kp NON_US_BACKSLASH
 &kp LEFT_ALT  &kp A  &kp S  &kp D           &kp F           &kp G                   &mmv MOVE_LEFT  &mkp LCLK       &mmv MOVE_RIGHT  &kp H        &kp J          &kp K      &kp L    &kp SEMI  &kp SQT
-&kp LCTRL     &kp Z  &kp X  &kp C           &kp V           &kp B      &mkp RCLK                    &mmv MOVE_DOWN                   &kp N        &kp M          &kp COMMA  &kp DOT  &kp FSLH  &kp ESC
+&kp LCTRL     &kp Z  &kp X  &kp C           &kp V           &kp B      &mkp MCLK                    &mmv MOVE_DOWN                   &kp N        &kp M          &kp COMMA  &kp DOT  &kp FSLH  &kp ESC
                             &lt 1 LEFT_WIN  &kp LEFT_SHIFT  &kp SPACE                                                                &lt 2 SPACE  &kp BACKSPACE  &kp ENTER
             >;
 
-            sensor-bindings = <&inc_dec_kp RIGHT LEFT>, <&rsr_trans>;
+            sensor-bindings = <&inc_dec_kp DOWN UP>, <&rsr_trans>;
         };
 
         Symbols {
             display-name = "Kernel";
             bindings = <
-&kp TAB           &kp N1        &kp N2        &kp N3        &kp N4          &kp N5                               &kp UP                &kp N6     &kp N7         &kp N8         &kp N9     &kp N0     &kp ESC
-&kp LEFT_ALT      &trans        &trans        &trans        &trans          &trans                     &kp LEFT  &mkp LCLK  &kp RIGHT  &kp LEFT   &kp UP         &kp DOWN       &kp RIGHT  &kp MINUS  &kp EQUAL
-&kp LEFT_CONTROL  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3    &bt BT_SEL 4  &mkp RCLK              &kp DOWN              &kp HOME   &kp PAGE_UP    &kp PAGE_DOWN  &kp END    &trans     &trans
-                                              &trans        &kp LEFT_SHIFT  &kp SPACE                                                  &kp SPACE  &kp BACKSPACE  &kp ENTER
+&kp TAB           &kp N1        &kp N2        &kp N3        &kp N4          &kp N5                                &kp UP                &kp N6     &kp N7         &kp N8         &kp N9     &kp N0     &kp ESC
+&kp LEFT_ALT      &trans        &trans        &trans        &trans          &trans                      &kp LEFT  &mkp LCLK  &kp RIGHT  &kp LEFT   &kp UP         &kp DOWN       &kp RIGHT  &kp MINUS  &kp EQUAL
+&kp LEFT_CONTROL  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3    &bt BT_SEL 4  &kp K_MUTE              &kp DOWN              &kp HOME   &kp PAGE_UP    &kp PAGE_DOWN  &kp END    &trans     &trans
+                                              &trans        &kp LEFT_SHIFT  &kp SPACE                                                   &kp SPACE  &kp BACKSPACE  &kp ENTER
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP>, <&rsr_trans>;
@@ -75,14 +75,14 @@
 
         Control {
             bindings = <
-&trans  &trans            &trans             &mmv MOVE_UP    &trans           &trans                                   &kp UP               &trans  &trans           &trans           &trans  &trans  &trans
-&trans  &trans            &mmv MOVE_LEFT     &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &trans                         &kp LEFT  &trans    &kp RIGHT  &trans  &mkp LCLK        &mkp RCLK        &trans  &trans  &trans
-&trans  &ext_power EP_ON  &ext_power EP_OFF  &trans          &rgb_ug RGB_HUI  &rgb_ug RGB_HUD  &kp K_MUTE              &kp DOWN             &trans  &trans           &trans           &trans  &trans  &trans
-                                             &rgb_ug RGB_ON  &rgb_ug RGB_OFF  &rgb_ug RGB_EFF                                               &trans  &rgb_ug RGB_SPI  &rgb_ug RGB_BRD
+&trans  &trans            &trans             &mmv MOVE_UP    &trans           &trans                                  &kp UP               &trans  &trans           &trans           &trans  &trans  &trans
+&trans  &trans            &mmv MOVE_LEFT     &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &trans                        &kp LEFT  &trans    &kp RIGHT  &trans  &mkp LCLK        &mkp RCLK        &trans  &trans  &trans
+&trans  &ext_power EP_ON  &ext_power EP_OFF  &trans          &rgb_ug RGB_HUI  &rgb_ug RGB_HUD  &mkp MCLK              &kp DOWN             &trans  &trans           &trans           &trans  &trans  &trans
+                                             &rgb_ug RGB_ON  &rgb_ug RGB_OFF  &rgb_ug RGB_EFF                                              &trans  &rgb_ug RGB_SPI  &rgb_ug RGB_BRD
             >;
 
             label = "Sudo";
-            sensor-bindings = <&inc_dec_kp DOWN UP>;
+            sensor-bindings = <&inc_dec_kp RIGHT LEFT>;
         };
     };
 };
